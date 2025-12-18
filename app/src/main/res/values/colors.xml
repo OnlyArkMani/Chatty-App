@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="purple_200">#BBDEFB</color>
+    <color name="purple_500">#2196F3</color>
+    <color name="purple_700">#1976D2</color>
+    <color name="teal_200">#80CBC4</color>
+    <color name="teal_700">#00897B</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Chat Message Colors -->
+    <color name="message_sent">#2196F3</color>
+    <color name="message_received">#F5F5F5</color>
+    <color name="message_received_dark">#2C2C2E</color>
+
+    <!-- Avatar Colors -->
+    <color name="avatar_default">#4FC3F7</color>
+    <color name="avatar_blue">#4FC3F7</color>
+    <color name="avatar_green">#81C784</color>
+    <color name="avatar_orange">#FFB74D</color>
+    <color name="avatar_red">#E57373</color>
+    <color name="avatar_purple">#BA68C8</color>
+</resources>
